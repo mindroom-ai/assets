@@ -41,7 +41,7 @@ The paintings are AI-generated. [prompts.json](prompts.json) has every prompt, w
 
 - **Day:** GPT-5.4 Image 2 painted a first version, which isn't kept here, and then repainted it with the whole house in view. A sheet of the painted avatars set the style.
 - **Night:** two models relit the day painting from the same prompt. `night.png` mixes the results: 62% Nano Banana 3 and 38% GPT-5.4 Image 2.
-- **Rooms, cellar and dusk:** GPT-5.4 Image 2 painted these with the day painting as the example. For the six rooms above ground it also got a close-up of a matching room. The files are exactly what the model returned.
+- **Rooms, cellar and dusk:** GPT-5.4 Image 2 painted these with the day painting as the example. For each of the six rooms above ground, it also got a close-up of one room from that painting. The files are exactly what the model returned.
 - **Last changes to day and night:** the landscape was mirrored 700 pixels to the left, the sky was continued 170 pixels upwards, and a plain grey tea towel in the kitchen was repainted as striped linen.
 
 In `prompts.json`, `day` is the painting before those last changes. To get it back, keep the bottom right 2560 × 1440 pixels of `day.png`; only the tea towel differs.
