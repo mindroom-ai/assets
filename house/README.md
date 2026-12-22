@@ -4,7 +4,7 @@
   <a href="day.png"><img src="previews/day.webp" alt="A house on a hillside in the early morning, cut open to show its rooms" width="800" /></a>
 </p>
 
-Ten paintings made for the [MindRoom website](https://mindroom.chat), at full size. They show one house: cut open by day and by night, seven of its rooms up close, and the outside at dusk. The style matches the [painted agent avatars](../avatars/painted/README.md).
+Ten paintings made for the [MindRoom website](https://mindroom.chat), at full size. They show one house: cut open by day and by night, seven rooms up close, and the outside at dusk. The style matches the [painted agent avatars](../avatars/painted/README.md).
 
 ## Gallery
 
@@ -23,25 +23,27 @@ Click an image to open its full-size PNG.
 | File | Pixels | Painting |
 | --- | --- | --- |
 | [`day.png`](day.png) | 3260 × 1610 | The house cut open, early in the morning. The left half is open sky and hills, with room for a headline. |
-| [`night.png`](night.png) | 3260 × 1610 | The same view at night, with the lamps lit. It lines up with `day.png` to within a pixel, so one can fade into the other. |
+| [`night.png`](night.png) | 3260 × 1610 | The same view at night, with the lamps lit. It lines up with `day.png`, so one can fade into the other. |
 | [`attic.png`](attic.png) | 2304 × 1728 | A trunk full of journals and letters, and a telescope. |
 | [`workshop.png`](workshop.png) | 2304 × 1728 | Tools on a pegboard, and two jigsaw pieces that fit together. |
-| [`hall.png`](hall.png) | 2304 × 1728 | Five telephones wired to one switchboard. |
+| [`hall.png`](hall.png) | 2304 × 1728 | Five telephones around a small switchboard. |
 | [`living-room.png`](living-room.png) | 2304 × 1728 | Two armchairs, tea for two, a laptop, and a sleeping cat. |
 | [`front-door.png`](front-door.png) | 2304 × 1728 | A locked door, a board of keys, and sealed letters. |
-| [`bedroom.png`](bedroom.png) | 2304 × 1728 | Closed curtains, a quilted bed, and a diary with its key. |
+| [`bedroom.png`](bedroom.png) | 2304 × 1728 | Closed curtains, a quilted bed, and a diary with its key. This room isn't in the cut-open house. |
 | [`cellar.png`](cellar.png) | 3024 × 1296 | A laptop on a table, connected to a small computer and a pair of server cabinets. |
 | [`dusk.png`](dusk.png) | 3024 × 1296 | The whole house from outside, with its windows lit. |
 
-The website uses compressed copies. It leaves off the beam at the top of the cellar, and stretches the dusk sky downwards so text on it stays readable.
+The website uses compressed copies. It crops off the beam at the top of the cellar, and spreads the violet of the dusk sky further down so that light text on it stays readable.
 
 ## How they were made
 
-The paintings are AI-generated. [prompts.json](prompts.json) has every prompt, with the models and the images that went with it.
+The paintings are AI-generated. [prompts.json](prompts.json) has every prompt, with its models and a note of the images that were sent along.
 
-- **Day:** GPT-5.4 Image 2 painted a first version, then repainted it with the whole house in view. A sheet of the painted avatars set the style.
-- **Night:** two models relit the finished day painting from the same prompt. `night.png` mixes the results: 62% Nano Banana 3 and 38% GPT-5.4 Image 2.
-- **Day and night, afterwards:** the landscape was mirrored 700 pixels to the left, the sky was continued 170 pixels upwards, and the grey tea towel in the kitchen became striped linen.
-- **Rooms, cellar and dusk:** GPT-5.4 Image 2 painted each one with the day painting as its example. These files are exactly what the model returned.
+- **Day:** GPT-5.4 Image 2 painted a first version, which isn't kept here, and then repainted it with the whole house in view. A sheet of the painted avatars set the style.
+- **Night:** two models relit the day painting from the same prompt. `night.png` mixes the results: 62% Nano Banana 3 and 38% GPT-5.4 Image 2.
+- **Rooms, cellar and dusk:** GPT-5.4 Image 2 painted these with the day painting as the example. For the six rooms above ground it also got a close-up of a matching room. The files are exactly what the model returned.
+- **Last changes to day and night:** the landscape was mirrored 700 pixels to the left, the sky was continued 170 pixels upwards, and a plain grey tea towel in the kitchen was repainted as striped linen.
 
-Running a prompt again gives a painting in the same style, never the same painting.
+In `prompts.json`, `day` is the painting before those last changes. To get it back, keep the bottom right 2560 × 1440 pixels of `day.png`; only the tea towel differs.
+
+Regeneration can match the style but will not reproduce identical pixels.
