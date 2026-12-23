@@ -1,0 +1,135 @@
+{
+  "style": "Painted house",
+  "generated_with": "OpenRouter",
+  "paintings": [
+    {
+      "name": "day-first-version",
+      "models": [
+        "openai/gpt-5.4-image-2"
+      ],
+      "aspect_ratio": "16:9",
+      "references": [
+        "a sheet of painted agent avatars"
+      ],
+      "prompt": "Create one wide 16:9 hand-painted illustration that will be the opening picture of a website.\n\nSTYLE. Use the attached painted objects as the exact PAINTING STYLE reference: warm hand-painted gouache and oil-brush texture, matte pigment, visible directional brushwork, softly varied broad colour planes, crisp major contours, deep teal and navy accents, honey-amber and brick-terracotta warmth, cream plaster. Mature editorial illustration by a skilled painter, calm and tactile. Not cartoonish, not a children's toy, not glossy 3D, no outlines drawn in black ink.\n\nCOMPOSITION. A tall charming house stands on the RIGHT, cut open like a dollhouse: the front wall is removed so we look straight into its rooms. The view is a strict flat front elevation: every floor is perfectly horizontal, every wall perfectly vertical, no perspective tilt. The house fills the right 54 percent of the picture, from 44 percent to 97 percent of the width, and is tall: its chimney almost touches the top edge and its cellar reaches down below the ground line to near the bottom edge. The LEFT 42 percent is open, calm, almost flat sky with low rolling hills only along the bottom fifth, because a headline will be set there. Nothing else in the sky.\n\nTHE HOUSE. Terracotta pitched roof, thick cream plaster outer walls, deep teal timber floors and dividing walls of even thickness, one brick chimney. Eight rooms of generous size on a clean regular grid, each with its own wall colour and ONE large hero object plus a few quiet furnishings, uncluttered and readable when small:\n- Attic, one wide room under the roof: a wooden trunk with a stack of old journals and photographs, a telescope at a round window. Wall soft plum.\n- Second floor left: a study. A big open book under a brass magnifying glass on a desk, tall bookshelves. Wall mint green.\n- Second floor right: a hallway nook. A red rotary telephone on a small table, a framed landscape picture, a coat stand. Wall pale turquoise.\n- First floor left: a kitchen. A large wall calendar with terracotta squares, a kettle and an orange mug on a wooden counter, a hanging lamp. Wall lavender.\n- First floor right: a living room. An open suitcase being packed, a big brass compass and an unrolled map on a low table, an armchair with a sleeping cat. Wall dusty rose.\n- Ground floor left: an entrance and mail room. A teal front door, a wall of wooden pigeonholes with cream envelopes sealed in red wax. Wall soft apricot.\n- Ground floor right: a workshop. A workbench with a toolbox and two large jigsaw pieces, one honey wood and one teal, tools on a pegboard. Wall cornflower blue.\n- Cellar, one wide room below the ground line, dug into dark earth: a small neat server cabinet with tiny amber lights, a shelf of preserve jars, a bicycle. Wall deep navy.\n\nLIGHT. Early morning. The sky is a soft lavender paper colour (#cdb8e6) at the top, melting into pale peach near the horizon. Hills in muted sage and blue-green. Gentle daylight; a warm lamp is lit in every room so the rooms glow slightly.\n\nNO people, no faces, no robots, no screens with writing, no letters, numbers, words, logos or watermark anywhere, no border, no frame, no birds, no clouds with hard edges. Full-bleed painting to every edge."
+    },
+    {
+      "name": "day",
+      "models": [
+        "openai/gpt-5.4-image-2"
+      ],
+      "aspect_ratio": "16:9",
+      "references": [
+        "day-first-version",
+        "a sheet of painted agent avatars"
+      ],
+      "prompt": "The first attached image is a painting I love. Repaint the SAME painting, same objects, same room arrangement, same palette, same gouache and oil-brush texture, with only these composition changes. The second attached image shows the painted objects whose style must be matched.\n\n1. Zoom out so the complete house fits: the whole terracotta roof with its ridge is visible with a clear strip of sky above it (about 5 percent of the picture height), and the complete cellar with its floor is visible with a strip of dark earth below it (about 4 percent).\n2. The house stands further right and is a little narrower: its left outer wall is at 49 percent of the picture width, its right outer wall at 95 percent. The brick chimney is on the right slope of the roof.\n3. The view stays a strict flat front elevation like a dollhouse with the front removed: every floor perfectly horizontal, every wall perfectly vertical, deep teal timber floors and dividers of even thickness.\n4. The attic is one single plum-coloured room that fills the whole triangle under the roof symmetrically. No white wedge, no extra wall in the attic.\n5. The left 47 percent stays open calm sky, soft lavender (#cbb7e4) at the top melting into pale peach near the horizon, with low rolling sage and blue-green hills only in the bottom quarter, and one small round tree far away on a hill. Below the grass on the left the ground is dark plum-brown earth, only about 10 percent of the picture height.\n6. Keep every room as uncluttered as in the reference, with one large hero object each: attic trunk with journals and telescope at the round window; study with the big open book and brass magnifying glass and tall bookshelves (mint wall); hallway with the red rotary telephone, framed landscape and coat stand (turquoise wall); kitchen with the wall calendar, teal kettle and orange mug (lavender wall); living room with the open suitcase, brass compass on a map, and the ginger cat asleep in a green armchair (dusty rose wall); entrance with the teal front door and pigeonholes with cream envelopes and red wax seals (apricot wall); workshop with the honey and teal jigsaw pieces, wooden toolbox and pegboard (cornflower wall); cellar with a small server cabinet with tiny amber lights, shelves of preserve jars and a teal bicycle (navy wall).\n\nEarly morning light, a warm lamp glowing in each room. No people, no faces, no robots, no letters, numbers, words, logos or watermark. Full-bleed painting to every edge, no border."
+    },
+    {
+      "name": "night",
+      "models": [
+        "google/gemini-nano-banana-3",
+        "openai/gpt-5.4-image-2"
+      ],
+      "aspect_ratio": "16:9",
+      "references": [
+        "day"
+      ],
+      "prompt": "Edit the first attached painting: turn the early morning into a clear quiet night. This is a precise relighting edit. Keep EVERY object, wall, floor, roof tile, hill contour and the framing in exactly the same position, size and shape, so that the two paintings can be laid over each other. Change only light and colour.\n\n- Sky: deep indigo night (#1c1840 at the top) melting into muted violet and a thin dusky plum glow (#4a3a6e) just above the hills. A sparse scatter of small soft painted stars, more towards the top. No moon.\n- Hills, grass and earth: dark blue-green and indigo silhouettes, still softly readable.\n- Roof, chimney and outer plaster walls: in moonlit shadow, cool and dark, still readable.\n- Every room: the lamps are ON and the rooms glow warmly, honey-amber light pooling around each lamp, the wall colours of each room stay recognisable but deeper and richer. The rooms are clearly the brightest thing in the picture and the house looks warm and inhabited.\n- The round attic window shows night sky. The server cabinet has bright tiny amber lights.\n\nSame hand-painted gouache and oil-brush texture, matte pigment. No people, no letters, numbers, words, logos or watermark. Full-bleed to every edge, no border."
+    },
+    {
+      "name": "attic",
+      "models": [
+        "openai/gpt-5.4-image-2"
+      ],
+      "aspect_ratio": "4:3",
+      "references": [
+        "day",
+        "a crop of day showing the attic"
+      ],
+      "prompt": "Create one hand-painted illustration of a single room, in exactly the painting style, palette and texture of the attached paintings: warm hand-painted gouache and oil-brush texture, matte pigment, visible directional brushwork, crisp major contours, mature editorial illustration. The first attached image is the house this room belongs to. The second attached image is a small view of the room itself or of its neighbour: keep that wall colour family, the furniture character and the light.\n\nVIEW. Strict flat front elevation, as if the front wall of a dollhouse was removed: floor perfectly horizontal, walls perfectly vertical, no perspective tilt, no vanishing point. The room fills the WHOLE picture from edge to edge; do not show the outside of the house, no outer walls, no frame, no beams at the picture edge.\n\nROOM. The attic, where memories are kept. Deep plum wall (#4b2b57) with the sloping dark timber rafters of the roof meeting at the top centre. In the middle a big old wooden trunk, its lid open, filled with neat rows of journals and bundled letters with ribbons, and a few old photographs standing on its edge (landscapes only). To the left a low shelf of leather notebooks in many colours. To the right a brass telescope on a tripod pointing at a round window with a pale blue sky. A brass table lamp on a stool.\n\nFew, large, generous objects with calm empty wall between them; it must read instantly at small size. A warm lamp is lit. No people, no faces, no robots, no letters, numbers, words, logos or watermark anywhere."
+    },
+    {
+      "name": "workshop",
+      "models": [
+        "openai/gpt-5.4-image-2"
+      ],
+      "aspect_ratio": "4:3",
+      "references": [
+        "day",
+        "a crop of day showing the workshop"
+      ],
+      "prompt": "Create one hand-painted illustration of a single room, in exactly the painting style, palette and texture of the attached paintings: warm hand-painted gouache and oil-brush texture, matte pigment, visible directional brushwork, crisp major contours, mature editorial illustration. The first attached image is the house this room belongs to. The second attached image is a small view of the room itself or of its neighbour: keep that wall colour family, the furniture character and the light.\n\nVIEW. Strict flat front elevation, as if the front wall of a dollhouse was removed: floor perfectly horizontal, walls perfectly vertical, no perspective tilt, no vanishing point. The room fills the WHOLE picture from edge to edge; do not show the outside of the house, no outer walls, no frame, no beams at the picture edge.\n\nROOM. The workshop, where every tool hangs ready. Cornflower blue wall (#5b86bf). A very large pegboard fills the upper middle with an orderly, satisfying arrangement of about fourteen different hand tools: hammer, saw, pliers, folding ruler, paint brush, spanner, shears, hand drill, chisel, tape measure. Below it a long honey-wood workbench with two big interlocking jigsaw pieces, one honey yellow and one teal, fitted together, an open wooden toolbox and a small chest of labelled-looking but BLANK little drawers. A teal pendant lamp hanging above.\n\nFew, large, generous objects with calm empty wall between them; it must read instantly at small size. A warm lamp is lit. No people, no faces, no robots, no letters, numbers, words, logos or watermark anywhere."
+    },
+    {
+      "name": "hall",
+      "models": [
+        "openai/gpt-5.4-image-2"
+      ],
+      "aspect_ratio": "4:3",
+      "references": [
+        "day",
+        "a crop of day showing the hallway"
+      ],
+      "prompt": "Create one hand-painted illustration of a single room, in exactly the painting style, palette and texture of the attached paintings: warm hand-painted gouache and oil-brush texture, matte pigment, visible directional brushwork, crisp major contours, mature editorial illustration. The first attached image is the house this room belongs to. The second attached image is a small view of the room itself or of its neighbour: keep that wall colour family, the furniture character and the light.\n\nVIEW. Strict flat front elevation, as if the front wall of a dollhouse was removed: floor perfectly horizontal, walls perfectly vertical, no perspective tilt, no vanishing point. The room fills the WHOLE picture from edge to edge; do not show the outside of the house, no outer walls, no frame, no beams at the picture edge.\n\nROOM. The telephone hall, where every line comes in. Turquoise wall (#58a9a5). Five old rotary and candlestick telephones of different shapes and colours, one brick red, one mustard yellow, one ivory, one teal, one plum, stand and hang on the wall at different heights, and all of their cloth-covered cords run neatly down the wall and join in one small wooden switchboard with brass plugs on a slim table in the middle. A coat stand with a hat at the right, a potted plant at the left, a brass lamp on the table.\n\nFew, large, generous objects with calm empty wall between them; it must read instantly at small size. A warm lamp is lit. No people, no faces, no robots, no letters, numbers, words, logos or watermark anywhere."
+    },
+    {
+      "name": "living-room",
+      "models": [
+        "openai/gpt-5.4-image-2"
+      ],
+      "aspect_ratio": "4:3",
+      "references": [
+        "day",
+        "a crop of day showing the living room"
+      ],
+      "prompt": "Create one hand-painted illustration of a single room, in exactly the painting style, palette and texture of the attached paintings: warm hand-painted gouache and oil-brush texture, matte pigment, visible directional brushwork, crisp major contours, mature editorial illustration. The first attached image is the house this room belongs to. The second attached image is a small view of the room itself or of its neighbour: keep that wall colour family, the furniture character and the light.\n\nVIEW. Strict flat front elevation, as if the front wall of a dollhouse was removed: floor perfectly horizontal, walls perfectly vertical, no perspective tilt, no vanishing point. The room fills the WHOLE picture from edge to edge; do not show the outside of the house, no outer walls, no frame, no beams at the picture edge.\n\nROOM. The living room, where everyone sits together. Dusty rose wall (#b65a66). Two comfortable armchairs, one moss green and one mustard, turned toward each other around a low round wooden table with a teapot, two cups and a small open laptop whose blank screen glows softly in warm cream (no writing). A ginger cat asleep in the green armchair. A floor lamp between the chairs, a framed landscape painting, a tall plant, a patterned rug.\n\nFew, large, generous objects with calm empty wall between them; it must read instantly at small size. A warm lamp is lit. No people, no faces, no robots, no letters, numbers, words, logos or watermark anywhere."
+    },
+    {
+      "name": "front-door",
+      "models": [
+        "openai/gpt-5.4-image-2"
+      ],
+      "aspect_ratio": "4:3",
+      "references": [
+        "day",
+        "a crop of day showing the entrance"
+      ],
+      "prompt": "Create one hand-painted illustration of a single room, in exactly the painting style, palette and texture of the attached paintings: warm hand-painted gouache and oil-brush texture, matte pigment, visible directional brushwork, crisp major contours, mature editorial illustration. The first attached image is the house this room belongs to. The second attached image is a small view of the room itself or of its neighbour: keep that wall colour family, the furniture character and the light.\n\nVIEW. Strict flat front elevation, as if the front wall of a dollhouse was removed: floor perfectly horizontal, walls perfectly vertical, no perspective tilt, no vanishing point. The room fills the WHOLE picture from edge to edge; do not show the outside of the house, no outer walls, no frame, no beams at the picture edge.\n\nROOM. The entrance hall, where you decide who gets in. Warm apricot wall (#e2a552). In the middle a big solid teal front door with a brass letterbox, a round brass peephole, a heavy brass lock and a brass chain. To the left of the door a wooden key board with eight different old keys, each on its own hook with a small coloured ribbon tag. To the right a small wooden table with a brass desk bell, a stack of cream envelopes sealed with red wax, and a wax seal stamp. A brass wall lantern above the table, a doormat.\n\nFew, large, generous objects with calm empty wall between them; it must read instantly at small size. A warm lamp is lit. No people, no faces, no robots, no letters, numbers, words, logos or watermark anywhere."
+    },
+    {
+      "name": "bedroom",
+      "models": [
+        "openai/gpt-5.4-image-2"
+      ],
+      "aspect_ratio": "4:3",
+      "references": [
+        "day",
+        "a crop of day showing the study"
+      ],
+      "prompt": "Create one hand-painted illustration of a single room, in exactly the painting style, palette and texture of the attached paintings: warm hand-painted gouache and oil-brush texture, matte pigment, visible directional brushwork, crisp major contours, mature editorial illustration. The first attached image is the house this room belongs to. The second attached image is a small view of the room itself or of its neighbour: keep that wall colour family, the furniture character and the light.\n\nVIEW. Strict flat front elevation, as if the front wall of a dollhouse was removed: floor perfectly horizontal, walls perfectly vertical, no perspective tilt, no vanishing point. The room fills the WHOLE picture from edge to edge; do not show the outside of the house, no outer walls, no frame, no beams at the picture edge.\n\nROOM. The bedroom, the most private room of the house. Deep calm blue-green wall (#23505a). Heavy plum curtains drawn closed over the window at the left. In the middle a neatly made wooden bed with a patchwork quilt in terracotta, mustard, teal and cream. To the right a wooden nightstand with a closed leather diary that has a brass clasp and a tiny key beside it, a small brass lamp with warm light and a glass of water. Slippers on a small rug. Quiet, safe, at home.\n\nFew, large, generous objects with calm empty wall between them; it must read instantly at small size. A warm lamp is lit. No people, no faces, no robots, no letters, numbers, words, logos or watermark anywhere."
+    },
+    {
+      "name": "cellar",
+      "models": [
+        "openai/gpt-5.4-image-2"
+      ],
+      "aspect_ratio": "21:9",
+      "references": [
+        "day"
+      ],
+      "prompt": "Create one wide hand-painted illustration, in exactly the painting style, palette and texture of the attached painting: warm hand-painted gouache and oil-brush texture, matte pigment, crisp major contours.\n\nSCENE. The cellar of the attached house, seen large, as one long room in strict flat front elevation, like a dollhouse with the front removed: the floor perfectly horizontal, walls perfectly vertical, no perspective tilt. The room fills the whole picture edge to edge. Deep navy plaster wall (#1c2b4a), dark stone floor, one thick teal timber beam along the top edge.\nFrom left to right, telling the story of starting small and growing: at the far left a small wooden table with an open plain laptop (blank softly glowing amber screen, no writing), an orange mug and a green desk lamp; in the middle a wooden shelf with preserve jars in amber, crimson and olive, and a small single metal computer box with two tiny amber lights on top of a crate; at the right a tidy pair of tall server cabinets in dark teal metal with rows of tiny amber lights, a neat bundle of cables running along the wall from the laptop table all the way to the cabinets; at the far right stone steps leading up and a teal bicycle leaning on the wall. Two warm lanterns on the wall.\nThe upper 45 percent of the wall is calm empty painted plaster.\n\nNo people, no letters, numbers, words, logos or watermark. Full-bleed painting to every edge, no border."
+    },
+    {
+      "name": "dusk",
+      "models": [
+        "openai/gpt-5.4-image-2"
+      ],
+      "aspect_ratio": "21:9",
+      "references": [
+        "day"
+      ],
+      "prompt": "Create one very wide panoramic hand-painted illustration, in exactly the painting style, palette and texture of the attached painting: warm hand-painted gouache and oil-brush texture, matte pigment, softly varied broad colour planes.\n\nSCENE. The same house, now seen from outside and from far away at blue hour, just after sunset. The house is closed and complete: cream plaster walls, terracotta pitched roof, one brick chimney, a teal front door, and every window lit with warm honey-amber light. It is small in the landscape, standing alone on a gentle hill at 76 percent of the picture width, about one third of the picture height tall. One round tree beside it. A pale winding footpath leads from the lower middle of the picture up to the door. Rolling hills in dark sage, blue-green and indigo fill the lower 45 percent; two or three tiny lit windows of other houses very far away on distant hills.\n\nSKY. The upper 55 percent is a large calm open sky: deep violet-indigo (#3a2f6b) at the top melting into mauve and a warm peach band near the horizon, a few small soft stars at the top. The left 60 percent of the picture stays calm and uncluttered, because a headline will be set there.\n\nNo people, no animals, no letters, numbers, words, logos or watermark. Full-bleed painting to every edge, no border."
+    }
+  ]
+}
