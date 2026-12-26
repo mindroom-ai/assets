@@ -42,7 +42,8 @@ The pictures are AI-generated. Nano Banana 3 painted version 9, and GPT Image 2.
 - **Glass house:** its rooms were repainted one by one. The prompts for that aren't kept here.
 - **Cross-section:** the footbridges moved up to the height of a floor and got doorways. The blueprint is computed from the same drawing.
 - **Wooden model and stained glass:** one person in each got legs, and the plain background grew to make room for the headline.
-- **Print and impossible house:** their paper was made pure white.
+- **Print:** the tint of the paper was taken out.
+- **Impossible house:** the whole picture was made 0.4% brighter.
 - **Tiles:** the wall got more tiles at the sides and on top, and became whiter.
 - **Nine painters:** two window bars that ran on into the sky were taken out.
 - **Five rooms:** the cube was bent onto an exact one, because the painted one was slightly too tall.
