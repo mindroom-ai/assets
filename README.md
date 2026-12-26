@@ -16,3 +16,9 @@ https://github.com/user-attachments/assets/1f121c89-5418-4f42-bdfe-fb9de0fecd03
 <a href="house/README.md"><img src="house/previews/day.webp" alt="A house on a hillside in the early morning, cut open to show its rooms" width="800" /></a>
 
 [Browse the ten paintings](house/README.md) made for the MindRoom website: a house cut open by day and by night, seven rooms up close, and the outside at dusk. The collection includes full-size PNGs and generation prompts.
+
+## Landing page styles
+
+<a href="landing-styles/README.md"><img src="landing-styles/previews/overview.webp" alt="Twelve versions of the opening screen of mindroom.chat" width="800" /></a>
+
+[Browse twelve versions](landing-styles/README.md) of the opening screen of the MindRoom website, from an architect's drawing to stained glass. The collection includes the screens, the mock-ups as web pages, full-size pictures, and generation prompts.
