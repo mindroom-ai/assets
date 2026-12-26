@@ -33,7 +33,7 @@ Click an image to open it at full size.
 | [`originals/`](originals) | The pictures before the repairs below, exactly as the models returned them. The three of the glass house are the finished paintings: day, night, and the bay at the end of the page. |
 | [`references/`](references) | The images that were sent along with the prompts, and the first versions of three pictures. |
 | [`prompts.json`](prompts.json) | The prompts, with their models and references. |
-| [`scripts/prepare.py`](scripts/prepare.py) | Makes everything in `pictures/` except the small logo from `originals/`. |
+| [`scripts/prepare.py`](scripts/prepare.py) | Makes the pictures in `pictures/` from `originals/`, and draws the pixel logo. |
 
 ## How they were made
 
@@ -42,7 +42,7 @@ The pictures are AI-generated. Nano Banana 3 painted version 9, and GPT Image 2.
 - **Glass house:** its rooms were repainted one by one. The prompts for that aren't kept here.
 - **Cross-section:** the footbridges moved up to the height of a floor and got doorways. The blueprint is computed from the same drawing.
 - **Wooden model and stained glass:** one person in each got legs, and the plain background grew to make room for the headline.
-- **Print and impossible house:** the tint of the paper was taken out.
+- **Print and impossible house:** their paper was made pure white.
 - **Tiles:** the wall got more tiles at the sides and on top, and became whiter.
 - **Nine painters:** two window bars that ran on into the sky were taken out.
 - **Five rooms:** the cube was bent onto an exact one, because the painted one was slightly too tall.
