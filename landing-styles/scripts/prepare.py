@@ -254,15 +254,17 @@ def tiles():
 def nine_painters():
     """Take out two thin window bars that ran on across a beam into the sky."""
     for name in ("nine-painters-evening", "nine-painters-night"):
-        a = load(name).astype(np.uint8)
-        grey = cv2.cvtColor(a, cv2.COLOR_RGB2GRAY).astype(np.float32)
-        mask = np.zeros(grey.shape, np.uint8)
+        a = load(name)
+        grey = cv2.cvtColor(a.astype(np.uint8), cv2.COLOR_RGB2GRAY).astype(np.float32)
         for x in (1207, 1447):
             part = grey[584:622, x - 16 : x + 17]
             dark = (blur(part, 5) - part).mean(0)
             bar = x - 16 + int(dark[4:-4].argmax()) + 4
-            mask[584:622, bar - 4 : bar + 5] = 255
-        save(name + ".jpg", cv2.inpaint(a, mask, 5, cv2.INPAINT_TELEA).astype(np.float32), 93)
+            left = a[584:622, bar - 7 : bar - 4].mean(1, keepdims=True)
+            right = a[584:622, bar + 5 : bar + 8].mean(1, keepdims=True)
+            across = np.linspace(0, 1, 9)[None, :, None]
+            a[584:622, bar - 4 : bar + 5] = left * (1 - across) + right * across  # the beam's edges run across
+        save(name + ".jpg", a, 93)
 
 
 # 11 Five rooms
