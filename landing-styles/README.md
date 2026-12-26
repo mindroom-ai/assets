@@ -31,7 +31,7 @@ Click an image to open it at full size.
 | [`pages/`](pages) | Versions 1 to 11 as web pages. Open one in a browser; the fonts come from Google Fonts. `build.py` writes the pages, and `shoot.cjs` takes the screenshots. |
 | [`pictures/`](pictures) | The finished pictures that the pages show, at full size. |
 | [`originals/`](originals) | The pictures before the repairs below, exactly as the models returned them. The three of the glass house are the finished paintings: day, night, and the bay at the end of the page. |
-| [`references/`](references) | The images that were sent along with the prompts. |
+| [`references/`](references) | The images that were sent along with the prompts, and the first versions of three pictures. |
 | [`prompts.json`](prompts.json) | The prompts, with their models and references. |
 | [`scripts/prepare.py`](scripts/prepare.py) | Makes everything in `pictures/` except the small logo from `originals/`. |
 
